@@ -5,7 +5,9 @@
 |key|value|
 |---|-----|
 |Name|倉嶋 渉(Wataru Kurashima)|
-|Twitter|[@What_R](https://twitter.com/What_R)|
+|Wantedly|https://www.wantedly.com/id/wataru_kurashima|
+|X|[@What_R](https://x.com/What_R)|
+|bluesky|[@watarukura](https://bsky.app/profile/watarukura.bsky.social)|
 |Facebook|[wataru.kurashima](https://www.facebook.com/wataru.kurashima)|
 |cosense|https://scrapbox.io/watarukura/|
 |Zenn|https://zenn.dev/watarukura|
@@ -28,6 +30,8 @@
     - 2017 から私用
   - Rust
     - 2021 から私用
+  - terraform
+    - 2021 から業務で利用
 
 - 日本語
   - ネイティブ
@@ -42,23 +46,23 @@
 ### その他
 
 - AWS
-  - Elastic Container Service
-  - DynamoDB
-  - Aurora(MySQL)
-  - SQS
-  - ...
-- [ユニケージ開発手法](https://www.usp-lab.com/methodology.html)
-- terraform
+  - 2015 から業務で利用
+- GCloud
+  - 2021 から業務で利用
+- Azure
+  - 2025 から一部のみ業務で利用
 
 ## 強み
 
 - 障害対応の業務復旧までの速度に自信あり
   - 特に、「周りの誰もがよくわからない」システムの対応は人一倍早い
 - ドキュメントのないシステムの運用経験が長い
+- ゼロからのCI/CDの整備
+- IaCがない環境へのIaCの導入
 
 ## やったことはないが興味があるもの
 
-- 関数型言語を使った開発
+- 少人数でAIフル活用した高速開発
 
 ## 登壇歴
 
@@ -74,6 +78,33 @@
 
 ## 職務経歴
 
+### 2025/03 - : 合同会社DMM.com
+
+職務: クラウドインフラエンジニア
+
+#### 組織横断支援
+
+- プレミアム機能開発支援
+- 脆弱性診断基盤構築
+- AIコードレビュー基盤構築
+- オンラインクレーン事業支援
+- ポーカー事業支援
+- ヘルスケア事業支援
+- ファイナンス事業支援
+
+### 2025/02 - : 合同会社RailloadSwitch
+
+職務: Webエンジニア(業務委託)
+
+#### ニュース収集パイプラインの作成
+
+- GCloudインフラの構築
+- GASによるX投稿システムの構築
+
+### 2025/02 - 2026/01: トラーナ株式会社
+
+職務: Webエンジニア(業務委託)
+
 ### 2023/11 - : 合同会社DMM.com
 
 職務: SRE(業務委託)
@@ -83,7 +114,7 @@
 - terraformのCI環境改善
 - AWSコスト可視化と削減
 
-### 2021/04 - : トラーナ株式会社
+### 2021/04 - 2025/01: トラーナ株式会社
 
 職務: Webアプリケーションエンジニア
 
